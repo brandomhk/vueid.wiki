@@ -22,4 +22,8 @@ var vd = new Vueid({
     'users': '++id, username, email'
   }
 })
+
+// get all users
+this.$vd.users.toArray(then() => {})
+// consult querys on dexie.js doc
 ```
